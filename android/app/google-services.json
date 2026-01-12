@@ -1,0 +1,48 @@
+{
+  "project_info": {
+    "project_number": "221185922638",
+    "firebase_url": "https://dream-voice-live-chat-default-rtdb.firebaseio.com",
+    "project_id": "dream-voice-live-chat",
+    "storage_bucket": "dream-voice-live-chat.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:221185922638:android:f6c5e67b8f10eca698551f",
+        "android_client_info": {
+          "package_name": "com.example.dream_voice_chat"
+        }
+      },
+      "oauth_client": [
+        {
+          "client_id": "221185922638-uphjndao39jkj5qronrs5f9ludhb3riu.apps.googleusercontent.com",
+          "client_type": 1,
+          "android_info": {
+            "package_name": "com.example.dream_voice_chat",
+            "certificate_hash": "f2050e23afe4f695a393e350b0656b6deb2cba2c"
+          }
+        },
+        {
+          "client_id": "221185922638-kluvjhs358q475nb2ibvepqa31pd0td0.apps.googleusercontent.com",
+          "client_type": 3
+        }
+      ],
+      "api_key": [
+        {
+          "current_key": "AIzaSyA1p9LVaOdmRnx8kbvAoid6CVSq4TEuEtM"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": [
+            {
+              "client_id": "221185922638-kluvjhs358q475nb2ibvepqa31pd0td0.apps.googleusercontent.com",
+              "client_type": 3
+            }
+          ]
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
